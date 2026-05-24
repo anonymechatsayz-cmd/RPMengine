@@ -1,0 +1,6 @@
+{
+  "name": "Acoustic Tach",
+  "description": "Progressive Web App that measures engine RPM from microphone audio in real time.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
